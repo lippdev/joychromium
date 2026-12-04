@@ -23,7 +23,7 @@
     "@playwright/test": "1.65.1",
     "@types/node": "26.6.11",
     "axe-core": "4.14.1",
-    "electron": "github:castlabs/electron-releases#v44.9.3+wvcus",
+    "electron": "github:castlabs/electron-releases#v45.5.0+wvcus",
     "electron-builder": "26.18.0",
     "esbuild": "^0.28.2",
     "preact": "^11.2.0",
@@ -186,7 +186,7 @@
     "rpm": {},
     "electronDownload": {
       "mirror": "https://github.com/castlabs/electron-releases/releases/download/",
-      "customDir": "v44.9.3+wvcus"
+      "customDir": "v45.5.0+wvcus"
     }
   },
   "author": {
