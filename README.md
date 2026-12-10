@@ -21,10 +21,10 @@ English · [Português (Brasil)](README.pt-BR.md)
 
 ### Windows 10/11
 
-Download **[JoyChromium 0.1.5](https://github.com/lippdev/joychromium/releases/tag/v0.1.5)**, the first stable Windows release.
+Download the **[latest stable JoyChromium release](https://github.com/lippdev/joychromium/releases/latest)**.
 
-- **`JoyChromium-0.1.5-win-x64.exe`** for Intel and AMD PCs.
-- **`JoyChromium-0.1.5-win-arm64.exe`** for Windows on ARM PCs.
+- **`*-win-x64.exe`** for Intel and AMD PCs.
+- **`*-win-arm64.exe`** for Windows on ARM PCs.
 
 Per-user install, no admin. Windows 10 or 11 and a controller: Xbox, PlayStation (DualShock / DualSense), Switch Pro, 8BitDo or any pad Windows sees as a gamepad.
 
