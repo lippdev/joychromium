@@ -21,10 +21,10 @@ Um navegador para a TV que você usa com o **controle de videogame**, do sofá. 
 
 ### Windows 10/11
 
-Baixe o **[JoyChromium 0.1.5](https://github.com/lippdev/joychromium/releases/tag/v0.1.5)**, a primeira versão estável para Windows.
+Baixe a **[versão estável mais recente do JoyChromium](https://github.com/lippdev/joychromium/releases/latest)**.
 
-- **`JoyChromium-0.1.5-win-x64.exe`** para PCs Intel e AMD.
-- **`JoyChromium-0.1.5-win-arm64.exe`** para PCs com Windows em ARM.
+- **`*-win-x64.exe`** para PCs Intel e AMD.
+- **`*-win-arm64.exe`** para PCs com Windows em ARM.
 
 Instala só para o seu usuário, sem administrador. Requer Windows 10 ou 11 e um controle: Xbox, PlayStation (DualShock / DualSense), Switch Pro, 8BitDo ou qualquer um que o Windows reconheça como gamepad.
 
